@@ -175,8 +175,6 @@ https://www.googleapis.com/auth/gmail.readonly
 
 Yeni scope eklendigi icin kullanicinin Google ile tekrar giris yapmasi gerekir. Daha once Google ile giris yaptiysaniz cikis yapip tekrar **Google ile devam et** butonunu kullanin.
 
-Not: Gmail `readonly` izni hassas/kisitli scope sayilabilir. Ders demosu icin kullanilabilir; canli yayin icin Google dogrulama ve gizlilik politikasi gerekebilir.
-
 Google girisi iki asamaya ayrilmistir:
 
 - **Google ile devam et:** sadece `profile` ve `email` ister. Genel giris icin kullanilir.
