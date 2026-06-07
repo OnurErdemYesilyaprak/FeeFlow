@@ -126,11 +126,6 @@ npm run build
 
 Backend calismaya devam ediyorsa sayfayi yenilemeniz yeterli olur.
 
-## 3D Logo
-
-Dashboard sidebar icinde `frontend/public/models/feeflow.glb` dosyasi Three.js ile render edilir.
-
-Bu ozellik icin frontend paketleri arasinda `three`, `@react-three/fiber` ve `@react-three/drei` bulunur. Ilk kez ekledikten sonra frontend icinde tekrar kurulum ve build alin:
 
 ```bash
 cd frontend
@@ -158,30 +153,7 @@ npm install
 npm run dev
 ```
 
-Gelistirme sirasinda sadece frontend uzerinde hizli calismak isterseniz Vite `http://localhost:5173` adresinde calisir. Tek porttan kullanmak icin `npm run build` aldiktan sonra backend portu olan `http://localhost:5000` adresini kullanin.
 
-## API Ozeti
-
-- `POST /api/auth/register`
-- `POST /api/auth/login`
-- `GET /api/auth/google`
-- `GET /api/auth/google/callback`
-- `GET /api/auth/me`
-- `GET /api/providers`
-- `GET /api/providers/:id/plans`
-- `GET /api/subscriptions`
-- `GET /api/subscriptions/summary`
-- `POST /api/subscriptions`
-- `PUT /api/subscriptions/:id`
-- `DELETE /api/subscriptions/:id`
-- `POST /api/subscriptions/:id/pay`
-- `GET /api/payments`
-- `GET /api/settings`
-- `PUT /api/settings`
-- `GET /api/exchange/rates?base=TRY`
-- `GET /api/integrations/gmail/subscription-scan`
-- `POST /api/integrations/gmail/suggestions/:id/accept`
-- `POST /api/integrations/gmail/suggestions/:id/dismiss`
 
 ## Gmail Abonelik Taramasi
 
