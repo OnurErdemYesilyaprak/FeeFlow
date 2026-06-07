@@ -64,21 +64,6 @@ Olusan ana tablolar:
 
 Veritabani import islemleri her calistirmada yapilmaz. Ilk kurulumda veya yeni migration geldiginde bir kere uygulanir.
 
-## Veritabani Dersi Konulari
-
-Projede ders kapsamindaki veritabani konulari su sekilde kullanildi:
-
-- **DCL:** `003_database_course_features.sql` icinde `CREATE ROLE`, `CREATE USER`, `GRANT`, `SET DEFAULT ROLE` komutlari var.
-- **TCL:** `sp_mark_subscription_paid` stored procedure icinde `START TRANSACTION`, `COMMIT`, `ROLLBACK` kullaniliyor.
-- **View:** `v_subscription_overview`, `v_user_spending_summary`, `v_category_spending`, `v_payment_history_stats`.
-- **Aggregate Functions:** view'lar icinde `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY` kullaniliyor.
-- **Trigger:** yeni kullanici icin otomatik ayar olusturma, abonelik fiyat kontrolu, kategori varsayilani ve odeme sonrasi reminder log kaydi var.
-- **Stored Procedure:** `sp_get_user_dashboard_summary` ve `sp_mark_subscription_paid`.
-
-Backend tarafinda odeme "odendi" isaretleme akisi once `sp_mark_subscription_paid` procedure'unu cagirir. Procedure yoksa uygulama eski transaction koduna fallback yapar.
-
-DCL bolumundeki kullanici sifreleri demo amaclidir. Teslim veya canli ortam icin mutlaka degistirilmelidir.
-
 ## ExchangeRate-API
 
 Doviz donusumu icin backend `.env` dosyasina ExchangeRate-API anahtari ekleyebilirsiniz:
